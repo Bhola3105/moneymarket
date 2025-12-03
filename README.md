@@ -25,4 +25,4 @@ It's a starter template intended to help you build a News + Market + Portfolio s
   - GET /api/watchlist/:userId
   - GET /api/articles
 
-- Replace demo data with real market APIs (Alpha Vantage, Twelve Data) and add caching.
+- Replace demo data with real market APIs (Alpha Vantage, Twelve Data) and add caching.# moneymarket
